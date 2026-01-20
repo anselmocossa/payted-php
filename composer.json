@@ -1,0 +1,49 @@
+{
+    "name": "payted/payted-php",
+    "description": "Official PHP SDK for Payted Payment Gateway - M-Pesa, Emola & Visa payments in Mozambique",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["payted", "payment", "gateway", "mpesa", "emola", "visa", "mozambique", "moz"],
+    "homepage": "https://payted.co.mz",
+    "authors": [
+        {
+            "name": "Payted Team",
+            "email": "dev@payted.co.mz"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "mockery/mockery": "^1.5",
+        "orchestra/testbench": "^8.0|^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Payted\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Payted\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Payted\\Laravel\\PaytedServiceProvider"
+            ],
+            "aliases": {
+                "Payted": "Payted\\Laravel\\PaytedFacade"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test-coverage": "phpunit --coverage-html coverage"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
