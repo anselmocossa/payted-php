@@ -32,7 +32,7 @@ class Payted
      *
      * @param string $apiToken Your Payted API token (Bearer token)
      * @param array<string, mixed> $options Configuration options
-     *   - base_url: API base URL (default: https://api.payted.co.mz)
+     *   - base_url: API base URL (default: https://pay.ted.co.mz/api)
      *   - timeout: Request timeout in seconds (default: 30)
      * @return PaytedClient
      */

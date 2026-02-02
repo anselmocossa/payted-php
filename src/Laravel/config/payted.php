@@ -36,7 +36,7 @@ return [
     |
     */
 
-    'base_url' => env('PAYTED_BASE_URL', 'https://api.payted.co.mz'),
+    'base_url' => env('PAYTED_BASE_URL', 'https://pay.ted.co.mz/api'),
 
     /*
     |--------------------------------------------------------------------------

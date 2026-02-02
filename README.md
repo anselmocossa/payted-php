@@ -16,7 +16,7 @@ composer require payted/payted-php
 use Payted\Payted;
 
 $client = Payted::client('seu-api-token', [
-    'base_url' => 'https://api.payted.co.mz', // opcional
+    'base_url' => 'https://pay.ted.co.mz/api', // opcional
     'timeout' => 60, // opcional, em segundos
 ]);
 ```

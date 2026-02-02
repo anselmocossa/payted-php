@@ -35,7 +35,7 @@ class PaytedClient
     public function __construct(string $apiToken, array $options = [])
     {
         $this->apiToken = $apiToken;
-        $this->baseUrl = rtrim($options['base_url'] ?? 'https://api.payted.co.mz', '/');
+        $this->baseUrl = rtrim($options['base_url'] ?? 'https://pay.ted.co.mz/api', '/');
         $this->timeout = $options['timeout'] ?? 30;
 
         $this->http = new Client([

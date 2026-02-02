@@ -27,7 +27,7 @@ class PaytedServiceProvider extends ServiceProvider
             return new PaytedClient(
                 $config['api_token'] ?? '',
                 [
-                    'base_url' => $config['base_url'] ?? 'https://api.payted.co.mz',
+                    'base_url' => $config['base_url'] ?? 'https://pay.ted.co.mz/api',
                     'timeout' => $config['timeout'] ?? 60,
                 ]
             );
