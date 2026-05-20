@@ -287,7 +287,7 @@ try {
 
 ## Suporte
 
-- Email: dev@payted.co.mz
+- Email: suporte@ted.co.mz
 - Documentação: https://docs.payted.co.mz
 
 ## Licença

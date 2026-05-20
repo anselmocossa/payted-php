@@ -327,7 +327,7 @@ DOCUMENTAÇÃO:
 - Cada classe tem PHPDoc com exemplos de uso
 
 SUPORTE:
-- Email: dev@payted.co.mz
+- Email: suporte@ted.co.mz
 - Docs: https://docs.payted.co.mz
 
 ";
